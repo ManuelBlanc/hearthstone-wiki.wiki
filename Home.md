@@ -1,1 +1,1 @@
-[Prueba](arena)
+Vease la [guia alojada aqui](Guia de arena).
