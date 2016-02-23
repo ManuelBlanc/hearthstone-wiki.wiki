@@ -11,10 +11,10 @@
 * Los mazos aleatorios de arena no te permiten hacer eso.
 * El resultado de la partida depende principalmente de los esbirros.
 * Cuatro ideas que pensar:
-  + **Iniciativa**: el jugador que no la tiene debe responder a lo que hace el otro.
-  + **Presencia**: medida relativa de la "fuerza" en tu tablero respecto al del oponente.
-  + **Jugo**: cuanta ventaja se le puede sacar al uso de los recursos (mana, cartas, vidas)
-  + **Presion**: es la diferencia de vidas junto con la amenaza que supone tu tablero.
+  + **[[Iniciativa]]**: el jugador que no la tiene debe responder a lo que hace el otro.
+  + **[[Presencia]]**: medida relativa de la "fuerza" en tu tablero respecto al del oponente.
+  + **[[Jugo]]**: cuanta ventaja se le puede sacar al uso de los recursos (mana, cartas, vidas).
+  + **[[Presion]]**: es la diferencia de vidas junto con la amenaza que supone tu tablero.
 * Algunas relaciones
   + Sacarle jugo a tus cartas te da presencia a largo plazo y mas opciones.
   + Tener una presencia fuerte te da presion
@@ -46,7 +46,7 @@ Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
   + Intenta tener al menos 6 criaturas de coste {2} para los primeros turnos.
 * **Cartas con jugo**: crean situaciones de 2x1 para tu enemigo. Tres categorias:
   + **Proactivas**: ((Piloted Shredder)) necesita dos ataques para ser destruido.
-  + **Reactivas**: ((Polymorph))+ping neutraliza un shredder usando una sola carta.
+  + **Reactivas**: ((Polymorph)) + ping neutraliza una ((Piloted Shredder)) usando una sola carta.
   + **Mixtas**: ((Bane of Doom)) mata un bicho enemigo y te da uno a ti.
 * **Cartas con presencia**:
   + Criaturas de coste {X} con 2X de stats (llamado "el test vanilla").
@@ -77,7 +77,7 @@ Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
 * **Infinite arena player**: alguien que puede encadenar arenas indefinidamente
 * El mejor tier list en mi opinion es el de http://ggoatgaming.com/tierlist/
 
-### Anexo: Turnos peligrosos
+### Anexo: Hechizos de AoE (Area of Effect)
 
 | Clase         | Carta               | Coste    | Calidad | Efecto          |
 | ------------- | ------------------- | -------- | ------- | --------------- |
