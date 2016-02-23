@@ -1,12 +1,13 @@
 # Guia de arena
+
 ### Introduccion
 * En preconstruido la mayoria de mazos pueden hacer >10 de daño de mano:
-  + **Druida** [Force of Nature] + [Savage Roar]
-  + **Mago** [Pyroblast] / 2x [Fireball]
-  + **Guerrero** [Grommash Hellscream] + [Cruel Taskmaster]
-  + **Brujo** [Doomguard] + [Power Overwhelming]
-  + **Picaro** [Deadly Poison] + [Tinker's Sharpsword Oil] + [Blade Flurry]
-* Es la razon por la que [Majordomo Executus] ... 💩
+  + **Druida** ((Force of Nature)) + ((Savage Roar))
+  + **Mago** ((Pyroblast)) / 2x ((Fireball))
+  + **Guerrero** ((Grommash Hellscream)) + ((Cruel Taskmaster))
+  + **Brujo** ((Doomguard)) + ((Power Overwhelming))
+  + **Picaro** ((Deadly Poison)) + [Tinker's Sharpsword Oil] + ((Blade Flurry))
+* Es la razon por la que ((Majordomo Executus)) ... 💩
 * Los mazos aleatorios de arena no te permiten hacer eso.
 * El resultado de la partida depende principalmente de los esbirros.
 * Cuatro ideas que pensar:
@@ -24,16 +25,16 @@
 
 #### Ejemplo de jugo vs. presencia
 * Tu lado del tablero esta vacio. El enemigo tiene una 2/3 y una 3/2.
-* Tienes {5} y tu mano consiste en un [Bomb Lobber] y una [Pit Fighter].
-1. [Bomb Lobber] garantiza el 2x1 inmediatamente → mas **jugo**.  
-   Prepara bajar una [Pit Fighter] cuando el enemigo este sin fuelle.  
+* Tienes {5} y tu mano consiste en un ((Bomb Lobber)) y una ((Pit Fighter)).
+1. ((Bomb Lobber)) garantiza el 2x1 inmediatamente → mas **jugo**.  
+   Prepara bajar una ((Pit Fighter)) cuando el enemigo este sin fuelle.  
    El enemigo lo puede castigar bajando un 5/5.
-2. [Pit Fighter] es un cuerpo 5/6 por {5} → mas **presencia**  
+2. ((Pit Fighter)) es un cuerpo 5/6 por {5} → mas **presencia**  
    Pone una amenaza mas grande en el tablero.  
-   El enemigo lo puede castigar echandole una [Fireball].
+   El enemigo lo puede castigar echandole una ((Fireball)).
 
 #### Ejemplo de jugo y presencia
-El [Fire Elemental] suele matar algo cuando entra en juego y tiene un cuerpo enorme.  
+El ((Fire Elemental)) suele matar algo cuando entra en juego y tiene un cuerpo enorme.  
 Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
 
 
@@ -44,12 +45,12 @@ Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
   + Tener al menos una carta para cada coste 2-6 ayuda a que no sobren manas.
   + Intenta tener al menos 6 criaturas de coste {2} para los primeros turnos.
 * **Cartas con jugo**: crean situaciones de 2x1 para tu enemigo. Tres categorias:
-  + **Proactivas**: [Piloted Shredder] necesita dos ataques para ser destruido.
-  + **Reactivas**: [Polymorph]+ping neutraliza un shredder usando una sola carta.
-  + **Mixtas**: [Bane of Doom] mata un bicho enemigo y te da uno a ti.
+  + **Proactivas**: ((Piloted Shredder)) necesita dos ataques para ser destruido.
+  + **Reactivas**: ((Polymorph))+ping neutraliza un shredder usando una sola carta.
+  + **Mixtas**: ((Bane of Doom)) mata un bicho enemigo y te da uno a ti.
 * **Cartas con presencia**:
   + Criaturas de coste {X} con 2X de stats (llamado "el test vanilla").
-  + Esbirros persistentes y dificiles de matar (eg, [Piloted Shredder]).
+  + Esbirros persistentes y dificiles de matar (eg, ((Piloted Shredder))).
   + El sigilo protege tu presencia hasta un momento que te sea favorable usarla.
   * Criaturas con habilidades como toque mortal o congelar
   + La mayoria de armas dan mucho daño por su coste de mana.
@@ -61,8 +62,8 @@ Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
 * **Ten siempre un plan para ganar**.
 * Intenta gastar todos los **cristales de mana** cada turno.
 * **Controlar el tablero es** una parte **fundamental** de la arena.
-* **No te sobre-extiendas** antes de un turno peligroso (turno 6 vs mago con [Flamestrike])
-* Pero si el mago no echa un [Flamestrike] obvio, es bastante posible que no lo tenga.  
+* **No te sobre-extiendas** antes de un turno peligroso (turno 6 vs mago con ((Flamestrike)))
+* Pero si el mago no echa un ((Flamestrike)) obvio, es bastante posible que no lo tenga.  
   Extenderse un poco mas exprime jugo de la situacion.
 * **No te arriesges innecesariamente**.
   + Si vas ganando, juega seguro para mantener la ventaja.
@@ -80,16 +81,16 @@ Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
 
 | Clase         | Carta               | Coste    | Calidad | Efecto          |
 | ------------- | ------------------- | -------- | ------- | --------------- |
-| Mago          | [Flamestrike]     | {7}      | Basica  | 4 daño          |
-| Paladin       | [Consecration]    | {4}      | Basica  | 2 daño          |
-| Druida        | [Swipe]           | {4}      | Basica  | 4+1 daño        |
-| Sacerdote     | [Holy Nova]       | {5}      | Basica  | 2 daño          |
-| Mago          | [Blizzard]        | {6}      | Rara    | 2 daño, congela |
-| Brujo         | [Hellfire]        | {5}      | Basica  | 3 daño (todo)   |
-| Guerrero      | [Whirlwind]       | {1}      | Basica  | 1 daño (todo)   |
-| Chaman        | [Lightning Storm] | {5}      | Rara    | 2-3 daño        |
-| Picaro        | [Fan of Knives ]  | {3}      | Basica  | 1 daño, roba    |
-| Picaro        | [Blade Flurry]    | {2}      | Rara    | daño del arma   |
+| Mago          | ((Flamestrike))     | {7}      | Basica  | 4 daño          |
+| Paladin       | ((Consecration))    | {4}      | Basica  | 2 daño          |
+| Druida        | ((Swipe))           | {4}      | Basica  | 4+1 daño        |
+| Sacerdote     | ((Holy Nova))       | {5}      | Basica  | 2 daño          |
+| Mago          | ((Blizzard))        | {6}      | Rara    | 2 daño, congela |
+| Brujo         | ((Hellfire))        | {5}      | Basica  | 3 daño (todo)   |
+| Guerrero      | ((Whirlwind))       | {1}      | Basica  | 1 daño (todo)   |
+| Chaman        | ((Lightning Storm)) | {5}      | Rara    | 2-3 daño        |
+| Picaro        | ((Fan of Knives ))  | {3}      | Basica  | 1 daño, roba    |
+| Picaro        | ((Blade Flurry))    | {2}      | Rara    | daño del arma   |
 
 
 ----
