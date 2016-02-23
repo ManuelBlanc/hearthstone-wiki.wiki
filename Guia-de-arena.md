@@ -6,7 +6,7 @@
   + **Mago** ((Pyroblast)) / 2x ((Fireball))
   + **Guerrero** ((Grommash Hellscream)) + ((Cruel Taskmaster))
   + **Brujo** ((Doomguard)) + ((Power Overwhelming))
-  + **Picaro** ((Deadly Poison)) + [Tinker's Sharpsword Oil] + ((Blade Flurry))
+  + **Picaro** ((Deadly Poison)) + ((Tinker's Sharpsword Oil)) + ((Blade Flurry))
 * Es la razon por la que ((Majordomo Executus)) ... 💩
 * Los mazos aleatorios de arena no te permiten hacer eso.
 * El resultado de la partida depende principalmente de los esbirros.
