@@ -1,1 +1,1 @@
-Vease la [guia alojada aqui](Guia de arena).
+Quiza estas buscando la [[Guia de arena]].
