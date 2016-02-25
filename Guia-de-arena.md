@@ -1,27 +1,41 @@
 # Guia de arena
 
 ### Introduccion
-* En preconstruido la mayoria de mazos pueden hacer >10 de daño de mano:
+* En preconstruido, muchos mazos pueden hacer >10 de daño de mano:
   + **Druida** ((Force of Nature)) + ((Savage Roar))
   + **Mago** ((Pyroblast)) / 2x ((Fireball))
   + **Guerrero** ((Grommash Hellscream)) + ((Cruel Taskmaster))
   + **Brujo** ((Doomguard)) + ((Power Overwhelming))
   + **Picaro** ((Deadly Poison)) + ((Tinker's Sharpsword Oil)) + ((Blade Flurry))
-* Es la razon por la que ((Majordomo Executus)) ... 💩
+* (Es la razon por la que ((Majordomo Executus)) ... 💩).
 * Los mazos aleatorios de arena no te permiten hacer eso.
-* El resultado de la partida depende principalmente de los esbirros.
-* Cuatro ideas que pensar:
-  + **[[Iniciativa]]**: el jugador que no la tiene debe responder a lo que hace el otro.
-  + **[[Presencia]]**: medida relativa de la "fuerza" en tu tablero respecto al del oponente.
-  + **[[Jugo]]**: cuanta ventaja se le puede sacar al uso de los recursos (mana, cartas, vidas).
-  + **[[Presion]]**: es la diferencia de vidas junto con la amenaza que supone tu tablero.
-* Algunas relaciones
-  + Sacarle jugo a tus cartas te da presencia a largo plazo y mas opciones.
-  + Tener una presencia fuerte te da presion
-  + Tener presencia y la iniciativa te permite atacar de manera favorablemente jugosa
-  + Un enemigo presionado se puede ver obligado a hacer jugadas poco jugosas.
-  + Muchas veces la jugada que usa todo el jugo tambien aumenta la presencia.  
-    Pero no siempre! Se hace la distinccion para los casos interesantes,
+* El desarollo de la partida lo deciden principalmente los esbirros.
+* El control del tablero es vital para ganar.
+
+##### Iniciativa y presencia
+* El jugador que no tiene la moneda empieza con la **iniciativa**.
+* Consigue cada mana antes que el otro jugador y puede pegar un turno antes con sus bichos.
+* La moneda da una unica oportunidad al otro jugador a quitarle la iniciativa.
+* Esto le permite atacar de manera que sea favorable, por ejemplo para forzar 2x1.
+* Para sacarle partido, necesitas tener **presencia** en el tablero.
+* Es una medida relativa de la fuerza en tu lado con respecto al del oponente.
+* Cartas como el ((Chillwind Yeti)) son grandes para su coste y dan bastante presencia.
+
+##### Jugo
+* El **jugo** es la ventaja que le puedes sacar al uso de los recursos: cartas, mana, vidas, etc.
+* Por ejemplo, ((Flame Imp)) cambia 1 mana, 1 carta y 3 vidas por un cuerpo 3/2.
+* Pierdes jugo si sobra daño al matar un enemigo.
+
+##### Presion
+* ...
+
+##### ¿Como se relacionan?
+* Sacarle jugo a tus cartas te da presencia a largo plazo y mas opciones.
+* Tener una presencia fuerte te da presion
+* Tener presencia y la iniciativa te permite atacar de manera favorablemente jugosa
+* Un enemigo presionado se puede ver obligado a hacer jugadas poco jugosas.
+* Muchas veces la jugada que usa todo el jugo tambien aumenta la presencia.  
+  Pero no siempre! Se hace la distinccion para los casos interesantes,
 
 #### Ejemplo de jugo vs. presencia
 * Tu lado del tablero esta vacio. El enemigo tiene una 2/3 y una 3/2.
@@ -72,25 +86,31 @@ Contempla esos **JODIDOS MUSCULOS** <sup>HECHOS POR DIOSES</sup>
 
 ### Miscelaneo
 * **3 victorias (WR: 50%)**: Da 3 premios y se recupera la inversion de 150g.
+  Ademas, te ha dado el privilegio de jugar una arena!
 * **7 victorias (WR: 70%)**: Premio de 150g garantizado. Profiteroles!
   (A veces con menos victorias tambien te toca 150g!)
 * **Infinite arena player**: alguien que puede encadenar arenas indefinidamente
 * El mejor tier list en mi opinion es el de http://ggoatgaming.com/tierlist/
+* **No te desanimes por perder!**. El componente aleatorio de los mazos de arena
+  es lo que la hace unica, pero por otro lado introduce mucha varianza.
+  Hasta los mejores jugadores a veces acaban con menos de 3 victorias.
+* Jugando, puedes hacer cosas que reduzcan la varianza. 
 
-### Anexo: Hechizos de AoE (Area of Effect)
+### Anexo: Cartas que pueden darle la vuelta a la partida
 
-| Clase         | Carta               | Coste    | Calidad | Efecto          |
-| ------------- | ------------------- | -------- | ------- | --------------- |
-| Mago          | ((Flamestrike))     | {7}      | Basica  | 4 daño          |
-| Paladin       | ((Consecration))    | {4}      | Basica  | 2 daño          |
-| Druida        | ((Swipe))           | {4}      | Basica  | 4+1 daño        |
-| Sacerdote     | ((Holy Nova))       | {5}      | Basica  | 2 daño          |
-| Mago          | ((Blizzard))        | {6}      | Rara    | 2 daño, congela |
-| Brujo         | ((Hellfire))        | {5}      | Basica  | 3 daño (todo)   |
-| Guerrero      | ((Whirlwind))       | {1}      | Basica  | 1 daño (todo)   |
-| Chaman        | ((Lightning Storm)) | {5}      | Rara    | 2-3 daño        |
-| Picaro        | ((Fan of Knives ))  | {3}      | Basica  | 1 daño, roba    |
-| Picaro        | ((Blade Flurry))    | {2}      | Rara    | daño del arma   |
+| Clase         | Carta                  | Coste    | Calidad | Efecto                             |
+| ------------- | ---------------------- | -------- | ------- | ---------------------------------- |
+| Todas         | ((Mind Control Tech))  | {3}      | Rara    | 3/3, roba un esbirro si hay 4      |
+| Mago          | ((Flamestrike))        | {7}      | Basica  | 4 daño AoE                         |
+| Mago          | ((Fireball))           | {4}      | Basica  | 6 de daño dirigod                  |
+| Paladin       | ((Consecration))       | {4}      | Basica  | 2 daño AoE                         |
+| Paladin       | ((Muster for Battle))  | {3}      | Rara    | Arma 1/4, pone 3x 1/1              |
+| Paladin       | ((Argent Protector))   | {2}      | Comun   | 2/2 que da escudo divino           |
+| Druida        | ((Swipe))              | {4}      | Basica  | 4+1 daño  AoE                      |
+| Sacerdote     | ((Holy Nova))          | {5}      | Basica  | 2 daño AoE, tambien cura           |
+| Chaman        | ((Fire Elemental))     | {6}      | Basica  | 6/5 que hace 3 daño                |
+| Guerrero      | ((Fiery War Axe))      | {2}      | Basica  | Arma 3/2                           |
+| Druida        | ((Ironbark Protector)) | {8}      | Rara    | 8/8 con provocar                   |
 
 
 ----
