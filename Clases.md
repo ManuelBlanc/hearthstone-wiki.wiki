@@ -49,8 +49,8 @@ Los maestros hechiceros de este mundo, utilizan la magia para las cosas mas disp
 ### Monje
 Maestros de las artes marciales, usan su cuerpo como arma, manejando la energia vital o chi. Son capaces de imbuir sus puñetazos y patadas con fuego o sombras.
 * **Maestro Cervecero**: usando el arte marcial del buey robusto, y usando pocimas secretas (y algo alcoholicas) para ignorar el daño y aguantar más, el maestro cervecero es un rival temible (tank)
-* **Viajero del viento**: usando la fuerza vital y una mezcla de artes marciales, luchas con tus propios puños y patadas. Uno de los atacantes más rápidos que puedes encontrar. (dps)
-* **Tejedor de niebla**: usando el poder de la niebla y de la vida, este monje se dedica a atender a los demas, sanandoles para que puedan continuar luchando (healer)
+* **Viajero del Viento**: usando la fuerza vital y una mezcla de artes marciales, luchas con tus propios puños y patadas. Uno de los atacantes más rápidos que puedes encontrar. (dps)
+* **Tejedor de Niebla**: usando el poder de la niebla y de la vida, este monje se dedica a atender a los demas, sanandoles para que puedan continuar luchando (healer)
 
 ### Paladín
 Guerreros a los que la luz les guía y les da poder, la usan tanto para protegerse como para curar a sus aliados, y también para castigar al enemigo. Ya sea desde la primera linea o entre los hechiceros, apoyan a sus aliados con poderosas bendiciones.
