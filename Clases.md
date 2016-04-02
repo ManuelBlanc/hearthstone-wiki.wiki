@@ -4,9 +4,9 @@
 * Blablubli
 
 ## Roles
-* DPS:: significa daño por segundo. Pew pew.
-* Tank: sadomaso.
-* Healer: cura que te cura.
+* **DPS**: significa daño por segundo. Pew pew.
+* **Tank**: sadomaso.
+* **Healer**: cura que te cura.
 
 ## Clases
 Ahora, en orden estrictamente alfabético, describiré brevemente las clases que puedes elegir para tu personaje en el World of Warcraft, y las especializaciones disponibles para cada una.
