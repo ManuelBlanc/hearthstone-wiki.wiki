@@ -9,13 +9,13 @@
 * **Healer**: cura que te cura.
 
 ## Clases
-Ahora, en orden estrictamente alfabético, describiré brevemente las clases que puedes elegir para tu personaje en el World of Warcraft, y las especializaciones disponibles para cada una.
+Ahora, en estricto orden alfabético, describiré brevemente las clases que puedes elegir para tu personaje en el World of Warcraft, y las especializaciones disponibles para cada una.
 
 ### Brujo
-Manejas energias viles y te comunicas con demonios, sometiendolos a tu voluntad. El fin justifica los medios, el poder obtenido vale la pena.
-* **Aflicción**: usas tu magia oscura y vil para corromper al enemigo, viendole morir lentamente en tus manos (dps)
-* **Demonología**: tus conocimientos sobre demonios hacen que sometas especies mas poderosas, y acabes transformandote * temporalmente en uno. (Dps)
-* **Destrucción**: la magia vil es un magnifico combustible para tus hechizos ígneos y oscuro. Llegaras a manipular la energia caotica (dps)
+Manejas energías viles y te comunicas con demonios, sometiéndolos a tu voluntad. El fin justifica los medios, el poder obtenido vale la pena.
+* **Aflicción**: usas tu magia oscura y vil para corromper al enemigo, viéndole morir lentamente en tus manos. Cosechas fragmentos de alma para empoderar tus hechizos. (DPS)
+* **Demonología**: tus conocimientos sobre demonios hacen que sometas especies más poderosas, que convoques diablillos espontáneamente, y acabes transformándote temporalmente en un poderoso demonio. (DPS)
+* **Destrucción**: la magia vil es un magnífico combustible para tus hechizos ígneos y oscuros. Llegarás a manipular la energia caótica, liberando tu poder en descargas devastadoras. (DPS)
 
 ### Cazador
 Ligado a la naturaleza, pero de una forma no magica. Atacas a distancia con arco, ballesta o rifle y llevas una bestia como mascota.
