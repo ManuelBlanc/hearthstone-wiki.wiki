@@ -68,7 +68,7 @@ Los asesinos, ladrones y forajidos también tienen un lugar en el campo de batal
 La clase que engloba gente mas distinta, lo que los une es su devocion hacia una deidad o conjunto de deidades. Ya sea un maestro del vudú trol, una sacerdotisa de elune elfa o un adorador de An'she tauren, es capaz de manejar la luz... y las sombras que genera.
 * **Disciplina**: tu fe en tu deidad te protege a ti y a tus amigos, creando escudos que lo enemigos deben atravesar para llegar a ellos. Sabes que la batalla no es un lugar docil, y que la luz trae consigo sombras, asi que eres capaz de causar daño si la situacion lo requiere. (healer)
 * **Sagrado**: usando tu fe invocas a la luz para curar a tus aliados. Usando diversos chakras puedes focalizar este poder de distintas formas segun convenga, para curar a un solo compañero o a todos los que esten en una zona, por ejemplo. (healer)
-* **Sombras**: invocas el poder de las sombras y el vacio  para dañar a tus contrincantes, torturando tanto su mente como su cuerpo. Caminos al filo de la cordura, ya que parte de tu poder proviene de o tiene que ver con los mismos dioses antiguos (dps)
+* **Sombras**: invocas el poder de las sombras y el vacio  para dañar a tus contrincantes, torturando tanto su mente como su cuerpo. Caminas al filo de la cordura, ya que parte de tu poder proviene de o tiene que ver con los mismos dioses antiguos (dps)
 
 ## Clases héroe
 Blablubli
