@@ -4,7 +4,9 @@
 * Blablubli
 
 ## Roles
-* Blublibla
+* DPS:: significa daño por segundo. Pew pew.
+* Tank: sadomaso.
+* Healer: cura que te cura.
 
 ## Clases
 Ahora, en orden estrictamente alfabético, describiré brevemente las clases que puedes elegir para tu personaje en el World of Warcraft, y las especializaciones disponibles para cada una.
@@ -71,4 +73,13 @@ La clase que engloba gente mas distinta, lo que los une es su devocion hacia una
 * **Sombras**: invocas el poder de las sombras y el vacio  para dañar a tus contrincantes, torturando tanto su mente como su cuerpo. Caminas al filo de la cordura, ya que parte de tu poder proviene de o tiene que ver con los mismos dioses antiguos (dps)
 
 ## Clases héroe
-Blablubli
+Por lo visto, siempre antiguos enemigos vueltos buenos. DK+DH.
+
+### Caballero de la Muerte
+* **Sangre**: klokkkljhi. (Tank)
+* **Escarcha**: aksdhausd. (DPS)
+* **Profano**: erefefeffd. (DPS)
+
+### Cazador de Demonios
+* **Destrucción?**: gff7gfug. (DPS)
+* **Venganza**: ijihhig. (Tank)
