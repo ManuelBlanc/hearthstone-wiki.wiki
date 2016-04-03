@@ -34,7 +34,7 @@ La unica clase que tiene 4 especializaciones. Eres un tio en contacto con la nat
 * ![dps] **Equilibrio**: te transformas en lechucico y lanzas hechizos.
 * ![dps] **Feral**: te transformas en gato y atacas con tus garras desde el sigilo.
 * ![tank] **Guardián**: te transformas en oso y aguantas los golpes.
-* **Restauración**: curas con el poder de la naturaleza. (Heal)
+* ![heal] **Restauración**: curas con el poder de la naturaleza.
 
 ### Guerrero
 Los combatientes cuerpo a cuerpo por excelencia, usan el arma perfecta para cada situacion.
