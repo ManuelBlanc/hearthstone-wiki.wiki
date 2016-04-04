@@ -13,4 +13,4 @@
 * **Renolock**: una variante de **handlock** pero algo más agresivo y que tiene a ((Reno Jackson)) para recuperarse rápido. A pesar de que la restricción de no llevar duplicados perjudica en algunos momentos, la flexibilidad de curarse nada más bajar a ((Molten Giant)) gratis aporta mucha consistencia.
 
 ## Z -
-* **Zoolock**: mazo de brujo aggro, que usa esbirros difíciles de eliminar completamente como ((Imp Gang Boss)) junto a la capacidad de llenar el tablero fácilmente para acabar con el enemigo rápidamente. Se diferencia de otros aggro en que el poder de héroe evita que te quedes sin cartas en la mano. Existe una variante más **midrange** llamada **demonlock**.
+* **Zoolock**: mazo de brujo aggro, que usa esbirros difíciles de eliminar completamente como ((Imp Gang Boss)) o ((Haunted Creeper)) junto a la capacidad de llenar el tablero fácilmente para acabar con el enemigo rápidamente. Se diferencia de otros aggro en que el poder de héroe evita que te quedes sin cartas en la mano. Existe una variante más **midrange** llamada **demonlock**.
