@@ -4,7 +4,7 @@
 * Blablubli
 
 ## Roles
-* [dps][dps] **DPS**: significa daño por segundo. Pew pew.
+* ![dps][dps] **DPS**: significa daño por segundo. Pew pew.
 * ![tank][tank] **Tank**: sadomaso.
 * ![heal][heal] **Healer**: cura que te cura.
 
