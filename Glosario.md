@@ -1,9 +1,10 @@
 ## A -
-#### Aggro:
-arquetipo de mazo que trata de terminar la partida lo mas rápidamente posible. Suelen tener muchos  esbirros de bajo coste (<4) para intentar matar al oponente antes del turno 7-8. Algunas cartas representativas de este tipo son ((Leper Gnome)), ((Abusive Sergeant)) o ((Argent Horserider)). Se usa, por ejemplo, en cazador (**face hunter**), paladín (**eboladin**) y brujo (**zoolock**).
+#### Aggro
+* Arquetipo de mazo que trata de terminar la partida lo mas rápidamente posible. Suelen tener muchos  esbirros de bajo coste (<4) para intentar matar al oponente antes del turno 7-8. Algunas cartas representativas de este tipo son ((Leper Gnome)), ((Abusive Sergeant)) o ((Argent Horserider)). Se usa, por ejemplo, en cazador (**face hunter**), paladín (**eboladin**) y brujo (**zoolock**).
 
 ## H -
-* **Handlock**: mazo de brujo que se basa en la sinergías generadas por el poder de héroe, que acumula cartas en tu mano mientras reduce tu vida. Aprovechan esto con cartas como ((Twilight Drake)), y suelen acabar la partida con ((Molten Giant)) y ((Lord Jaraxxus)). Tienen una gran cantidad de daño en área y de esbirros que proporcionen provocar a sus gigantes para aguantar hasta el **late game**.
+#### Handlock
+* Mazo de brujo que se basa en la sinergías generadas por el poder de héroe, que acumula cartas en tu mano mientras reduce tu vida. Aprovechan esto con cartas como ((Twilight Drake)), y suelen acabar la partida con ((Molten Giant)) y ((Lord Jaraxxus)). Tienen una gran cantidad de daño en área y de esbirros que proporcionen provocar a sus gigantes para aguantar hasta el **late game**.
 
 ## M -
 * **Malylock**: mazo de brujo basado en la sinergía entre dragones con cartas como ((Twilight Guardian)) y ((Blackwing Corruptor)) que controla el tablero y remata con combo de ((Malygos)) + hechizos como ((Darkbomb)) y ((Soulfire)). Al contrario que otros mazos con ((Malygos)) no es necesario el combo para ganar la partida.
