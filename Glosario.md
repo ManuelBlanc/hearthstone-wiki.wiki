@@ -5,7 +5,7 @@
 * **Handlock**: mazo de brujo que se basa en la sinergías generadas por el poder de héroe, que acumula cartas en tu mano mientras reduce tu vida. Aprovechan esto con cartas como ((Twilight Drake)), y suelen acabar la partida con ((Molten Giant)) y ((Lord Jaraxxus)).
 
 ## M -
-* **Malylock**: mazo de brujo basado en la sinergía entre dragones con cartas como ((Twilight Protector)) y ((Blackwing Corruptor)) que controla el tablero y remata con combo de ((Malygos)) + hechizos como ((Darkbomb)) y ((Soulfire)).
+* **Malylock**: mazo de brujo basado en la sinergía entre dragones con cartas como ((Twilight Guardian)) y ((Blackwing Corruptor)) que controla el tablero y remata con combo de ((Malygos)) + hechizos como ((Darkbomb)) y ((Soulfire)).
 
 * **Midrange**: arquetipo de mazo intermedio, que usa el jugo y presencia de sus cartas de coste intermedio (4-7) para terminar la partida. Normalmente suelen actuar de forma agresiva contra mazos control y algo más defensiva contra mazos aggro. Ejemplos típicos de cartas presentes en este arquetipo son ((Piloted Shredder)), ((Savannah Highmane)) o ((Fire Elemental)). Suelen usarse las clases cazador, chamán, paladín o druida en este arquetipo.
 
