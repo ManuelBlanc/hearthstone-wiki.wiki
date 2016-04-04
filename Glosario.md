@@ -1,6 +1,6 @@
 ## A -
 #### Aggro
-* Arquetipo de mazo que trata de terminar la partida lo mas rápidamente posible. Suelen tener muchos  esbirros de bajo coste (<4) para intentar matar al oponente antes del turno 7-8. Algunas cartas representativas de este tipo son ((Leper Gnome)), ((Abusive Sergeant)) o ((Argent Horserider)). Se usa, por ejemplo, en cazador ([Face Hunter]#facehunter ), paladín (**eboladin**) y brujo (**zoolock**).
+* Arquetipo de mazo que trata de terminar la partida lo mas rápidamente posible. Suelen tener muchos  esbirros de bajo coste (<4) para intentar matar al oponente antes del turno 7-8. Algunas cartas representativas de este tipo son ((Leper Gnome)), ((Abusive Sergeant)) o ((Argent Horserider)). Se usa, por ejemplo, en cazador (**face hunter**), paladín (**eboladin**) y brujo ([Zoolock](#zoolock)).
 
 ## H -
 #### Handlock
