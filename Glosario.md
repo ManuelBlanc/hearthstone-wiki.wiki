@@ -63,7 +63,9 @@
 ## R -
 #### Renolock
 * Una variante de [handlock](#handlock) pero algo más agresivo y que tiene a ((Reno Jackson)) para recuperarse rápido. A pesar de que la restricción de no llevar duplicados perjudica en algunos momentos, la flexibilidad de curarse nada más bajar a ((Molten Giant)) gratis aporta mucha consistencia.
-* Solo tener una copia de cada carta le quita consistencia al 
+* Solo tener una copia de cada carta sacrifica consistencia a cambio de la poderosa curacion que ofrece ((Reno Jackson)).
+* La mayoria de mazos [aggro](#aggro) son incapaces de volver a hacer 30 puntos de daño una vez que ya han descargado su mano.
+* Puede ayudar a ganar contra [control](#control) si la partida se alarga y ambos jugadores entran en modo fatiga.
 
 ## Z -
 #### Zoolock
