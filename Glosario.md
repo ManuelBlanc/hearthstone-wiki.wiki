@@ -3,7 +3,7 @@
 * Arquetipo de mazo que trata de arrollar al oponente antes de que pueda responder.
 * Suelen tener muchos esbirros de bajo coste (<4) para intentar matar al oponente antes del turno 7-8.
 * Algunas cartas representativas de este tipo son ((Leper Gnome)), ((Abusive Sergeant)) o ((Argent Horserider)).
-* Se usa, por ejemplo, en cazador ([face hunter](#face hunter)), paladín ([eboladin](#eboladin)) y brujo ([zoolock](#zoolock)).
+* Se usa, por ejemplo, en cazador ([face hunter](#facehunter)), paladín ([eboladin](#eboladin)) y brujo ([zoolock](#zoolock)).
 * Es un mazo _proactivo_: intenta tener siempre la iniciativa.
 * Se suele considerar el arquetipo "opuesto" a [control](#control).
 
@@ -16,7 +16,7 @@
   * Maneras de neutralizar los esbirros enemigos (eg, ((Execute)), ((Flamestrike)))
 * Una vez han estabilizado la partida, proceden a contraatacar.
 * Suelen jugar bastantes legendarias.
-* Ejemplos de mazos de esta categoria son control warrior, [freeze mage](#freeze-mage) y [handlock](#handlock).
+* Ejemplos de mazos de esta categoria son control warrior, [freeze mage](#freezemage) y [handlock](#handlock).
 * Es un mazo _reactivo_: para aguantar debe contrarestar lo que haga el oponente.
 * Se suele considerar el arquetipo "opuesto" a [aggro](#aggro).
 
@@ -24,7 +24,7 @@
 * Mazo [control](#control) de guerrero (duh!) que se centra en ganar armadura.
 * Su plan para ganar suele consistir en:
   * Turno 9: ((Alexstrasza))
-  * Turno 10: ((Grom Hellscream)) + ((Cruel Taskmaster))/((Death's Bite))
+  * Turno 10: ((Grommash Hellscream)) + ((Cruel Taskmaster))/((Death's Bite))
 
 ## F -
 #### Face Hunter
