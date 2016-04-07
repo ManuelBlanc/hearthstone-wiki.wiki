@@ -23,11 +23,14 @@
 * ((Imp Gang Boss))
 * ((Sea Giant)
 * ((Dark Peddler))
-* ((Relic Seeker))
+* ((Reliquary Seeker))
 * ((Soulfire))
 * ((Fist of Jaraxxus))
 * ((Big Game Hunter))
 * ((Dark Iron Dwarf))
+* ((Gormok the Impaler))
+* ((Echoing Ooze))
+* ((Hobgoblin))
 
 ### Resumen
 * Es un mazo a medio camino entre zoo y midrange.
