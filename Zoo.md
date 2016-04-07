@@ -18,12 +18,24 @@
 * 1x ((Loatheb))
 * 1x ((Dr Boom))
 
+#### Posibles inclusiones
+* ((Scarlet Crusader))
+* ((Imp Gang Boss))
+* ((Sea Giant)
+* ((Dark Peddler))
+* ((Relic Seeker))
+* ((Soulfire))
+* ((Fist of Jaraxxus))
+* ((Big Game Hunter))
+* ((Dark Iron Dwarf))
+
 ### Resumen
 * Es un mazo a medio camino entre zoo y midrange.
 * Su objetivo es ganar a traves del control del tablero
 * Juega muchos esbirros eficientes y baratos.
-* Usa ((Haunted Creeper)) y ((Nerubian Egg)) para mantener presencia aunque el enemigo use un ((Flamestrike)).
-* Usa el poder de heroe para volver a llenarse la mano y mantener presión.
-
-### Como jugarlo
-* TODO!
+* Intenta establecer un presencia fuerte cuanto antes.
+* No mates tu ((Haunted Creeper)) y ((Nerubian Egg)) si el enemigo puede tener un ((Flamestrike)) o ((Consecration)).
+* El ((Power Overwhelming)) y el ((Doomguard)) son utiles para rematar al oponente, Sin embargo, a veces es mas util usarlos antes para matar una amenaza grande (como el ((Emperor Thaurissan))).
+* Usa el poder de heroe cuando no puedas jugar esbirros para volver a llenarse la mano y mantener presión.
+* Si vas a atacar y robar, roba siempre antes. La carta que robes puede cambiar tu estrategia!
+* El posicionamiento de los esbirros es importante para aprovechar los efectos del ((Dire Wolf Alpha)) y ((Defender of Argus)).
