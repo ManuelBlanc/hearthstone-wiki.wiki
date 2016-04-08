@@ -19,26 +19,35 @@
 * 1x ((Dr Boom))
 
 #### Posibles inclusiones
+##### Generales
 * ((Scarlet Crusader))
-* ((Imp Gang Boss))
-* ((Sea Giant)
-* ((Dark Peddler))
-* ((Reliquary Seeker))
-* ((Soulfire))
-* ((Fist of Jaraxxus))
 * ((Big Game Hunter))
 * ((Dark Iron Dwarf))
-* ((Gormok the Impaler))
+* ((Dark Peddler))
+##### Para inundar la mesa
+* ((Imp Gang Boss))
 * ((Echoing Ooze))
+* ((Reliquary Seeker))
+* ((Sea Giant))
+* ((Gormok the Impaler))
+##### De descarte
+* ((Soulfire))
+* ((Fist of Jaraxxus))
+##### 
 * ((Hobgoblin))
 
 ### Resumen
-* Es un mazo a medio camino entre zoo y midrange.
-* Su objetivo es ganar a traves del control del tablero
-* Juega muchos esbirros eficientes y baratos.
-* Intenta establecer un presencia fuerte cuanto antes.
-* No mates tu ((Haunted Creeper)) y ((Nerubian Egg)) si el enemigo puede tener un ((Flamestrike)) o ((Consecration)).
-* El ((Power Overwhelming)) y el ((Doomguard)) son utiles para rematar al oponente, Sin embargo, a veces es mas util usarlos antes para matar una amenaza grande (como el ((Emperor Thaurissan))).
-* Usa el poder de heroe cuando no puedas jugar esbirros para volver a llenarse la mano y mantener presión.
-* Si vas a atacar y robar, roba siempre antes. La carta que robes puede cambiar tu estrategia!
-* El posicionamiento de los esbirros es importante para aprovechar los efectos del ((Dire Wolf Alpha)) y ((Defender of Argus)).
+* El mazo esta compuesto de:
+  * Esbirros eficientes ((Void Walker)), ((Flame Imp)), ((Argent Squire)), ((Haunted Creeper)).
+  * Formas de potenciar su ataque ((Abusive Sergeant)), ((Dire Wolf Alpha)), ((Power Overwhelming))
+* El objetivo es ganar a traves del control del tablero. La estrategia basica es:
+  * Bajar bichos eficientes los primeros turnos. Quieres establecer una presencia fuerte cuanto antes.
+  * Potenciarles el ataque para hacer intercambios favorables con los bichos enemigos.
+  * Poco a poco ve mellando las vidas enemigas con el daño que sobre.
+  * Sumar cuanto tienes de daño en todo momento para terminar la partida en cuanto puedas
+* **Si crees que el enemigo tiene un AoE...**
+  * Intenta mantener vivos a tu ((Haunted Creeper)), ((Piloted Shredder) y ((Nerubian Egg)).
+  * Aunque el enemigo eche un ((Flamestrike)) o ((Consecration)) te quedaran cosas en la mesa,
+* No tengas miedo de usar el ((Power Overwhelming)) o ((Doomguard)) para matar una amenaza grande (como ((Emperor Thaurissan))).
+* **Robar ANTES de jugar.** La carta que robes puede cambiar tu estrategia!
+* **La posición de los bichos importa!** Para sacarle máximo partido a ((Dire Wolf Alpha)) y ((Defender of Argus)).
