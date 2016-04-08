@@ -38,8 +38,12 @@
 
 ### Resumen
 * El mazo esta compuesto de:
-  * Esbirros eficientes ((Void Walker)), ((Flame Imp)), ((Argent Squire)), ((Haunted Creeper)).
-  * Formas de potenciar su ataque ((Abusive Sergeant)), ((Dire Wolf Alpha)), ((Power Overwhelming))
+  * Esbirros eficientes (**cuerpazos**): ((Void Walker)), ((Flame Imp)), ((Argent Squire)), ((Haunted Creeper)).
+  * Efectos que potencian otros bichos (**potenciadores**): ((Abusive Sergeant)), ((Dire Wolf Alpha)), ((Power Overwhelming))
+* Los potenciadores no tienen mucho impacto en una mesa vacía. Mejor bajar un cuerpazo siempre que sea posible.
+* Busca en la mano inicial cuerpazos. Tira los potenciadores AL MENOS que ya tengas un cuerpazo en mano.
+* Si aun así no tienes, mejor bajar un lobo turno 2 que no bajar nada.
+* El abusive es una excepción. Mejor no bajarlo en mesa vacía porque puede ser pingeado y no hace nada.
 * El objetivo es ganar a traves del control del tablero. La estrategia basica es:
   * Bajar bichos eficientes los primeros turnos. Quieres establecer una presencia fuerte cuanto antes.
   * Potenciarles el ataque para hacer intercambios favorables con los bichos enemigos.
