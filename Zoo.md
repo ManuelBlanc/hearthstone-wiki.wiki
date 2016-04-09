@@ -38,7 +38,7 @@
 
 ### Resumen
 * El mazo esta compuesto de:
-  * Esbirros eficientes (**cuerpazos**): ((Void Walker)), ((Flame Imp)), ((Argent Squire)), ((Haunted Creeper)).
+  * Esbirros eficientes (**cuerpazos**): ((Voidwalker)), ((Flame Imp)), ((Argent Squire)), ((Haunted Creeper)).
   * Efectos que potencian otros bichos (**potenciadores**): ((Abusive Sergeant)), ((Dire Wolf Alpha)), ((Power Overwhelming))
 * Los potenciadores no tienen mucho impacto en una mesa vacía. Mejor bajar un cuerpazo siempre que sea posible.
 * Busca en la mano inicial cuerpazos. Tira los potenciadores AL MENOS que ya tengas un cuerpazo en mano.
