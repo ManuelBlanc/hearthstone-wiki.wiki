@@ -50,7 +50,7 @@
   * Poco a poco ve mellando las vidas enemigas con el daño que sobre.
   * Sumar cuanto tienes de daño en todo momento para terminar la partida en cuanto puedas
 * **Si crees que el enemigo tiene un AoE...**
-  * Intenta mantener vivos a tu ((Haunted Creeper)), ((Piloted Shredder) y ((Nerubian Egg)).
+  * Intenta mantener vivos a tu ((Haunted Creeper)), ((Piloted Shredder)) y ((Nerubian Egg)).
   * Aunque el enemigo eche un ((Flamestrike)) o ((Consecration)) te quedaran cosas en la mesa,
 * No tengas miedo de usar el ((Power Overwhelming)) o ((Doomguard)) para matar una amenaza grande (como ((Emperor Thaurissan))).
 * **Robar ANTES de jugar.** La carta que robes puede cambiar tu estrategia!
