@@ -1,12 +1,10 @@
-# Guia de arena
-
 ### Introduccion
 * En preconstruido, muchos mazos pueden hacer >10 de daño de mano:
-  + **Druida** ((Force of Nature)) + ((Savage Roar))
+  + **Druida** ~~((Force of Nature)) + ((Savage Roar))~~
   + **Mago** ((Pyroblast)) / 2x ((Fireball))
   + **Guerrero** ((Grommash Hellscream)) + ((Cruel Taskmaster))
   + **Brujo** ((Doomguard)) + ((Power Overwhelming))
-  + **Picaro** ((Deadly Poison)) + ((Tinker's Sharpsword Oil)) + ((Blade Flurry))
+  + **Picaro** ~~((Deadly Poison)) + ((Tinker's Sharpsword Oil)) + ((Blade Flurry))~~
 * (Es la razon por la que ((Majordomo Executus)) ... 💩).
 * Los mazos aleatorios de arena no te permiten hacer eso.
 * El desarollo de la partida lo deciden principalmente los esbirros.
