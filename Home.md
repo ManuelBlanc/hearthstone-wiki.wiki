@@ -1,7 +1,12 @@
 ## HearthStone
+
+### General
 * [[Glosario]]
 * [[Guia de arena]]
-* [[Zoo]]
+* [[Guia de construido]]
 
-## World of Warcraft
-* [[Clases]]
+### Barajas
+* [[Zoo]] y [[Standard Zoo]]
+
+## Otras cosas
+* [[Clases]] del World of Warcraft
